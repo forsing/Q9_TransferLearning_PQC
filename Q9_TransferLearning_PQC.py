@@ -62,7 +62,7 @@ except ImportError:
 # =========================
 # Konfiguracija
 # =========================
-CSV_PATH = Path("/Users/4c/Desktop/GHQ/data/loto7hh_4600_k31.csv")
+CSV_PATH = Path("/data/loto7hh_4600_k31.csv")
 N_NUMBERS = 7
 N_MAX = 39
 
@@ -266,7 +266,7 @@ if __name__ == "__main__":
 Q9 Transfer Learning (PQC→PQC): CSV: /data/loto7hh_4600_k31.csv
 redova: 4600 | seed: 39
 BEST hparam: nq= 6 | L_src: 3 | L_tgt: 1 | head_scale: 0.5 | cos(bias, freq_csv): 0.917664
-predikcija NEXT: (9, 11, 18, 19, 21, 24, 25)
+predikcija NEXT: (9, 11, x, y, z, 24, 25)
 """
 
 
